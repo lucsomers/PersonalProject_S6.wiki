@@ -1,1 +1,1 @@
-[8.Distributed Data] (Learning Outcomes/8.Distributed Data)
+[8. Distributed Data] (Learning Outcomes/8. Distributed Data)
