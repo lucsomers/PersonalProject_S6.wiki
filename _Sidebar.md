@@ -2,7 +2,7 @@
 
 #### [Home](Home) 
 
-[Learning outcomes planning](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-planning)
+[My planning for each learning outcome](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-planning)
 
 # Learning outcomes
 
