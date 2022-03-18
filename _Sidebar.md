@@ -1,5 +1,8 @@
 #### [Home](Home) 
 
+#General
+[Learning outcomes planning]()
+
 # Learning outcomes
 
 [1. Developing and Deployment](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-1:-Developing-and-Deployment-of-Enterprise-Software-as-a-Professional)
