@@ -1,8 +1,8 @@
 #### [Home](Home) 
 
-#General
+# General
 
-[Learning outcomes planning](https://github.com/lucsomers/PersonalProject_S6/wiki/)
+[Learning outcomes planning](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-planning)
 
 # Learning outcomes
 
