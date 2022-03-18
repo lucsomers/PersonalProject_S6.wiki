@@ -4,7 +4,7 @@
 
 [Learning outcomes planning](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-planning)
 
-[[Developing and Deployment|1.-Developing-and-Deployment]]
+[[Developing and Deployment|Learning outcome 1: Developing and Deployment of Enterprise Software as a Professional]]
 
 # Learning outcomes
 
