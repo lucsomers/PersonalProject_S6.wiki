@@ -60,4 +60,4 @@ For this learning outcome, I will be taking the OWASP top 10 into consideration 
 
 ## Learning outcome 8 - Distributed Data
 
-For this learning outcome I will make use of multiple different platforms but still, make them communicate with each other. In this project, I will also come across different ethical issues such as what reviews we can just take from different websites, but also where to store info from different customers. 
+For this learning outcome, I will make sure my microservices in my personal project will be self-contained. They will have their own database and consume from that database when needed. For the group project I will make sure that there has been thought about what data will be stored and where.
