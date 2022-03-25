@@ -7,8 +7,10 @@
 # Learning outcomes
 
 [1. Developing and Deployment](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-1:-Developing-and-Deployment-of-Enterprise-Software-as-a-Professional)  
- [Proof of concept projects](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcomes-Learning-outcome-4:-Scalable-Architectures#proof-of-concept-projects)
+[Proof of concept projects](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcomes-Learning-outcome-4:-Scalable-Architectures#proof-of-concept-projects)
  
+***
+
 [2. Context-Based Research](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-2:-Context-Based-Research)
 
 [3. Preparation for Life Long Learning](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-3:-Preparation-for-Life-Long-Learning) 
