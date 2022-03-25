@@ -4,7 +4,9 @@
 For this learning outcome, I started making some proof of concept test applications. The first one was an empty one, after this, I got feedback from Jean-Paul to make my project with a template this actually made it clearer for me and easier to set up a project. 
 
 _Started with this:_
+
 ![image](https://user-images.githubusercontent.com/25814811/160077098-f7a4ffba-22fb-43dd-a411-87210459d7a7.png)
 
 _Got the feedback to use this:_
+
 ![image](https://user-images.githubusercontent.com/25814811/160077229-62cd9105-0e9e-4c08-b077-095c105b4219.png)
