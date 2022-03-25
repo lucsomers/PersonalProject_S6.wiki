@@ -3,6 +3,10 @@ Description
 
 ***
 
+* [Docker and Kubernetes][# Docker and Kubernetes]
+
+***
+
 # Docker and Kubernetes
 For this learning outcome, I started with working on understanding docker and Kubernetes. I followed the workshop that was given by the school and also made a tutorial for setting this all up. This was a lot clearer than the one out of the workshop and would certainly help the group and me.
 
@@ -17,4 +21,3 @@ For this subject, I started by looking into how you could use GitHub actions I m
 
 * Github actions document  
 [GitActionResearch.pdf](https://github.com/lucsomers/PersonalProject_S6/files/8348563/GitActionResearch.pdf)
-
