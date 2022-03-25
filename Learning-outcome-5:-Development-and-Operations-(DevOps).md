@@ -3,7 +3,7 @@ Description
 
 ***
 
-* [Docker and Kubernetes][#docker-and-kubernetes]
+* [Docker and Kubernetes](#docker-and-kubernetes)
 
 ***
 
