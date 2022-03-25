@@ -1,3 +1,10 @@
 > Besides functionality, you develop the architecture of enterprise software based on quality attributes. You especially consider attributes most relevant to enterprise contexts with high volume data and events. You design your architecture with future adaptation in mind. Your development environment supports this by being able to independently deploy and monitor the running parts of your application.
 
 # Proof of concept projects
+For this learning outcome, I started making some proof of concept test applications. The first one was an empty one, after this, I got feedback from Jean-Paul to make my project with a template this actually made it clearer for me and easier to set up a project. 
+
+_Started with this:_
+![image](https://user-images.githubusercontent.com/25814811/160077098-f7a4ffba-22fb-43dd-a411-87210459d7a7.png)
+
+_Got the feedback to use this:_
+![image](https://user-images.githubusercontent.com/25814811/160077229-62cd9105-0e9e-4c08-b077-095c105b4219.png)
