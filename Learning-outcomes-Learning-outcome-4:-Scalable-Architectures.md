@@ -1,6 +1,10 @@
 > Besides functionality, you develop the architecture of enterprise software based on quality attributes. You especially consider attributes most relevant to enterprise contexts with high volume data and events. You design your architecture with future adaptation in mind. Your development environment supports this by being able to independently deploy and monitor the running parts of your application.
 
+***
+
 * [Proof of concept projects](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcomes-Learning-outcome-4:-Scalable-Architectures#proof-of-concept-projects)
+
+***
 
 # Proof of concept projects
 For this learning outcome, I started making some proof of concept test applications. The first one was an empty one, after this, I got feedback from Jean-Paul to make my project with a template this actually made it clearer for me and easier to set up a project. 
