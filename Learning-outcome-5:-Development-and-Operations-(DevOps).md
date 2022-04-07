@@ -3,10 +3,8 @@ Description
 
 ***
 
-* [Docker and Kubernetes](#docker-and-kubernetes)  
-* [Github actions](#github-actions)
 * [Docker and Kubernetes](Docker-and-Kubernetes)
-
+* [Github actions](Github-actions)
 
 ***
 
