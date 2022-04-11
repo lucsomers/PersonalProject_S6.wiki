@@ -5,3 +5,5 @@ Description
 
 This week we worked on the design of the application within the group project. I made the design on a whiteboard and also made the decision to create a database for every service. I wanted this because services could work independently from other services this way. 
 
+![MicroservicesCommunicationDiagram (1)](https://user-images.githubusercontent.com/25814811/162681215-9842a4a4-2764-40ad-8d86-b425375e462e.jpg)
+
