@@ -4,3 +4,6 @@ Description
 Omschrijving bewijs:
 
 Reflectie:
+
+- individueele bijdragen
+- beschrijving hoe bewijs bijdraagt aan leer uitkomst
