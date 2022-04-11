@@ -11,4 +11,6 @@ During this week I finished my API gateway earlier than expected. When this happ
 
 [ApiGateway project](https://github.com/After-Dark-Communications/Q1-2022-APIGateway)
 
-During this project, I ran into a few problems with docker but after trial and error I found out how 
+During this project, I ran into a few problems with docker but after trial and error I found out how to overcome these and used Minikube to set up a dashboard application where I could view the containers and clusters in a nice overview. 
+
+[MinKube tutorial that I used](https://minikube.sigs.k8s.io/docs/start/)
