@@ -2,14 +2,14 @@
 When working within my project group we started working with GitHub projects for our kanban board to do standups and keep track of the progress of tasks. For our planning I made an excel sheet to keep track of when we needed to deliver products and sprints.
 
 ## Week 3
-This week I went all-in on the idea of GitHub projects. I made multiple boards to keep track of all our planning and tasks in one place. I made a board for the User stories and a board to keep track of all sprints independently. There is also a planning tab now that is used to see when sprints are going to end. You can even add tasks to the board and link them to userstories.
+This week I went all-in on the idea of GitHub projects. I made multiple boards to keep track of all our planning and tasks in one place. I made a board for the User stories and a board to keep track of all sprints independently. There is also a planning tab now that is used to see when sprints are going to end. You can even add tasks to the board and link them to user stories.
 
 ![image](https://user-images.githubusercontent.com/25814811/163330923-e180cb64-c3cd-4443-8307-f292cdf87ae0.png)
-_Image of our sprint planning_
+_Kanban board for our sprint planning_
 
 ![image](https://user-images.githubusercontent.com/25814811/163331068-74d93163-bddd-4a4c-87b3-0156f0597a84.png)
-__
+_All user stories collected together some are planned already_
 
 ![image](https://user-images.githubusercontent.com/25814811/163331231-6b7c6c45-afab-49f4-b802-a065eccbaae2.png)
-__
+_User story board that shows stories currently in progress_
 
