@@ -4,6 +4,8 @@ When working within my project group we started working with GitHub projects for
 ## Week 3
 This week I went all-in on the idea of GitHub projects. I made multiple boards to keep track of all our planning and tasks in one place. I made a board for the User stories and a board to keep track of all sprints independently. There is also a planning tab now that is used to see when sprints are going to end. You can even add tasks to the board and link them to user stories.
 
+***
+
 ![image](https://user-images.githubusercontent.com/25814811/163330923-e180cb64-c3cd-4443-8307-f292cdf87ae0.png)
 _Kanban board for our sprint planning_
 
