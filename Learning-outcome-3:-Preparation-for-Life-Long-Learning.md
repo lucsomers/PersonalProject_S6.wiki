@@ -10,4 +10,4 @@ Description
 When I started working I first looked into GitHub actions. I followed some tutorials and looked into the functionality of GitHub actions with the use of a POC project.
 
 - [Research github actions](github-actions)
-- []()
+- [github actions POC project](cicd-poc)
