@@ -16,3 +16,7 @@ _Started with this:_
 
 _Got the feedback to use this:_  
 ![image](https://user-images.githubusercontent.com/25814811/160077229-62cd9105-0e9e-4c08-b077-095c105b4219.png)
+
+***
+
+## Design for group project
