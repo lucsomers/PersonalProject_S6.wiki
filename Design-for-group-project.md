@@ -1,0 +1,1 @@
+For the group project, I contributed to the design of our application. It went through a few iterations before completion. Below are the different iterations we went through with the feedback we got to improve it.
