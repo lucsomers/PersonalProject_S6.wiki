@@ -8,4 +8,5 @@ Description
 ***
 
 ## Group project designs
-
+For the group project, we made designs that define how we build the services that we need to create an enterprise system. The results can be found on the following page:
+[Group project design page](Design-for-group-project)
