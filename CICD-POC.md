@@ -1,6 +1,7 @@
 I started working on a test application. This one is used to test new things through the use of the workshop method.
 
 The project below is used to test GitHub actions and see if they are running.
+
 [CICD POC project](https://github.com/lucsomers/S6_GitHubActionPOC)
 
 _Started with this:_  
