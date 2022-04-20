@@ -1,5 +1,5 @@
 ## Contents
-[Github actions](#github-actions)
+* [Github actions](#github-actions)
 
 ***
 
