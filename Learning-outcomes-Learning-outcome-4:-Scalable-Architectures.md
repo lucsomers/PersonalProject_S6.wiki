@@ -3,7 +3,7 @@
 ***
 ## Contents
 * [Proof of concept projects](#proof-of-concept-projects)
-* [Designs for group project](#Design-for-group-project)
+* [Designs for group project](#Design-for-a-group-project)
 
 ***
 
