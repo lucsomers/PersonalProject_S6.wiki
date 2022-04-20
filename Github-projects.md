@@ -1,7 +1,15 @@
-## Week 1
-When working within my project group we started working with GitHub projects for our kanban board to do standups and keep track of the progress of tasks. For our planning I made an excel sheet to keep track of when we needed to deliver products and sprints.
+## Contents
+* [Start of planning](#Start-planning)
+* [Github projects](#Github-projects)
 
-## Week 3
+***
+
+## Start planning
+When working within my project group we started working with GitHub projects for our kanban board to do standups and keep track of the progress of tasks. For our planning, I made an excel sheet to keep track of when we needed to deliver products and sprints.
+
+***
+
+## Github projects
 This week I went all-in on the idea of GitHub projects. I made multiple boards to keep track of all our planning and tasks in one place. I made a board for the User stories and a board to keep track of all sprints independently. There is also a planning tab now that is used to see when sprints are going to end. You can even add tasks to the board and link them to user stories.
 
 ***
