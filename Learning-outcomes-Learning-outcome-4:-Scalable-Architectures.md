@@ -3,7 +3,7 @@
 ***
 ## Contents
 * [Proof of concept projects](#proof-of-concept-projects)
-* [Designs for group project](#Design-for-a-group-project)
+* [Designs for group project](#Design-for-group-project)
 
 ***
 
@@ -20,7 +20,7 @@ _Got the feedback to use this:_
 
 ***
 
-## Design for a group project
+## Design for group project
 For the group project, I helped a lot with making and talking about the design of our application. On the following page, there is a description of what I did and how the process went while developing the designs.
 
 [Designs](Design-for-group-project)
