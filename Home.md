@@ -1,6 +1,10 @@
 # Contents
 [Planning for each learning outcome](learning-outcome-planning)
 
+
+***
+
+
 [1. Developing and Deployment](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-1:-Developing-and-Deployment-of-Enterprise-Software-as-a-Professional) 
 
 [2. Context-Based Research](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-2:-Context-Based-Research) 
