@@ -9,6 +9,8 @@
 # Proof of concept projects
 For this learning outcome, I started making some proof of concept test applications. The first one was an empty one, after this, I got feedback from Jean-Paul to make my project with a template this actually made it clearer for me and easier to set up a project. 
 
+[CICD POC project](https://github.com/lucsomers/S6_GitHubActionPOC)
+
 _Started with this:_  
 ![image](https://user-images.githubusercontent.com/25814811/160077098-f7a4ffba-22fb-43dd-a411-87210459d7a7.png)
 
