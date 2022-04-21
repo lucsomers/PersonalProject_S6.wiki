@@ -22,4 +22,4 @@
 
 [8. Distributed data](https://github.com/lucsomers/PersonalProject_S6/wiki/8:-Distributed-Data)
 
-[Template page](#template)
+[Template page](#Template-learning-outcome)
