@@ -21,3 +21,5 @@
 [7. Security by design](https://github.com/lucsomers/PersonalProject_S6/wiki/Learning-outcome-7:-Security-by-Design) 
 
 [8. Distributed data](https://github.com/lucsomers/PersonalProject_S6/wiki/8:-Distributed-Data)
+
+[Template page](#template)
