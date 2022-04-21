@@ -15,6 +15,7 @@ For this learning outcome, I started looking into docker and Kubernetes. This wa
 
 [Docker and Kubernetes](Docker-and-Kubernetes)
 
+#### Contribution
 ***
 
 ## Github actions
@@ -22,7 +23,7 @@ To set up the CI/CD pipeline I chose Github actions. With this, I wanted to make
 
 [Github actions](Github-actions)
 
-### Contribution
+#### Contribution
 
 This subject contributes to the learning outcome because it is the first step in understanding how to use and set up a CI/CD pipeline.
 
