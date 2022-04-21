@@ -1,11 +1,10 @@
 > Besides functionality, you develop the architecture of enterprise software based on quality attributes. You especially consider attributes most relevant to enterprise contexts with high volume data and events. You design your architecture with future adaptation in mind. Your development environment supports this by being able to independently deploy and monitor the running parts of your application.
 
-__Schrijf op waarom het bijdraagd aan de leeruitkomst__
-
 ***
 ## Contents
 * [Proof of concept projects](#proof-of-concept-projects)
 * [Designs for group project](#Design-for-group-project)
+* [Reflection](#reflection)
 
 ***
 
@@ -26,3 +25,8 @@ _Got the feedback to use this:_
 For the group project, I helped a lot with making and talking about the design of our application. On the following page, there is a description of what I did and how the process went while developing the designs.
 
 [Designs](Design-for-group-project)
+
+***
+
+## Reflection
+
