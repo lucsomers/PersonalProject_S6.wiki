@@ -9,6 +9,9 @@ Description
 
 For this subject, I described how we work within our project group you can find more info about our way of working here: [Github projects](github-projects)
 
+#### Contribution
+
+
 ## Reflection
 
 I would rate myself Proficient on this subject because I setup the rules and workflow for the way of working right now. I also see to the fact that we use the rules correctly and work the way I intended. I also contributed a lot to the designs of our project.
