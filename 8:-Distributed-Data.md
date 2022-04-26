@@ -20,8 +20,8 @@ This subject contributes to the learning outcome because the design is the way t
 ## Containerizing
 For this subject I containerized one of the microservices to be a deployable microservice. It can be run on any machine and will install mongoDB automatically on the first run.
 
-*[API gateway project](https://github.com/After-Dark-Communications/Q1-2022-APIGateway)
-*[survey api](https://github.com/After-Dark-Communications/Q1-2022-Express-Survey-Service)
+* [API gateway project](https://github.com/After-Dark-Communications/Q1-2022-APIGateway)
+* [survey api](https://github.com/After-Dark-Communications/Q1-2022-Express-Survey-Service)
 
 By downloading the projects above you can run the docker-compose of the API gateway and this will make sure the applications get to run together in 2 containers.
 
