@@ -4,4 +4,5 @@ The project below is used to test GitHub actions and see if they are running. I 
 
 [CICD POC project](https://github.com/lucsomers/S6_GitHubActionPOC)
 
-
+_This image shows a few runs of my testing while working on this project._
+![image](https://user-images.githubusercontent.com/25814811/165256382-5b0c915f-207f-4659-8a26-e76698b9b553.png)
