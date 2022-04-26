@@ -11,7 +11,8 @@ For this subject, I described how we work within our project group you can find 
 
 #### Contribution
 
+By learning to use Github projects I accomplished a central workspace where we keep all our documentation and codebases. The links that derive from this page lead to all places that would be useful or needed for specific tasks.
 
 ## Reflection
 
-I would rate myself Proficient on this subject because I setup the rules and workflow for the way of working right now. I also see to the fact that we use the rules correctly and work the way I intended. I also contributed a lot to the designs of our project.
+I would rate myself Proficient in this subject because I set up the rules and workflow for the way of working right now. I also see to the fact that we use the rules correctly and work the way I intended. I also contributed a lot to the designs of our project and take the lead in the group.
