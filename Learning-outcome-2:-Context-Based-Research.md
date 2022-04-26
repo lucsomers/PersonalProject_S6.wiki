@@ -13,14 +13,14 @@ Description
 
 ## Github actions
 
-For this subject I did research on how to implement GitHub actions the research can be found through the link below
+For this subject, I did research on how to implement GitHub actions the research can be found through the link below
 
 [Github actions](Github-actions)
 
 ### Contribution
-
+The research above is contributing to this learning outcome because it was my first research. I did need this to start working with GitHub actions that I need for the rest of the semester and the next.
 
 ***
 
 ## Reflection
-
+I would rate myself Orienting in this learning outcome because I still need to do full research on the use of blockchain within my project.
