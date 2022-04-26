@@ -25,4 +25,4 @@ This subject contributes to this learning outcome because it will make sure that
 ***
 
 ## Reflection
-I would rate myself Orienting in this learning outcome because I still need to look into authentication and security within the API gateway I do plan on working on this.
+I would rate myself Orienting in this learning outcome because I still need to look into authentication and security within the API gateway. I want to search for more info on the subject of securing the API gateway and I also want to look into how to work with tokens for use in our 
