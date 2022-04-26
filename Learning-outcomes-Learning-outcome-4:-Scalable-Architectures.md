@@ -38,3 +38,4 @@ By designing the microservice architecture the way it is now we can always scale
 
 ## Reflection
 
+Because I am still understanding the deployment of the microservices and load-balancing I rate myself a Beginner in this learning outcome.
