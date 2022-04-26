@@ -24,4 +24,4 @@ This subject contributes to the learning outcome because I think it is important
 
 ## Reflection
 
-I would rate myself orienting in this learning outcome because I am still looking into deployment to a cloud service. I am able to create a package through GitHub actions now and I can start to see value in deploying earlier than I did now. I will improve this in my next project.
+I would rate myself Orienting in this learning outcome because I am still looking into deployment to a cloud service. I am able to create a package through GitHub actions now and I can start to see value in deploying earlier than I did now. I will improve this in my next project.
