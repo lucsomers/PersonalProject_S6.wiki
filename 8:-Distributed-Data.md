@@ -23,7 +23,7 @@ For this subject I containerized one of the microservices to be a deployable mic
 *[API gateway project](https://github.com/After-Dark-Communications/Q1-2022-APIGateway)
 *[survey api](https://github.com/After-Dark-Communications/Q1-2022-Express-Survey-Service)
 
-By downloading the projects above you can run the docker-compose of the API gateway and this will make sure the applications get run together in 2 containers.
+By downloading the projects above you can run the docker-compose of the API gateway and this will make sure the applications get to run together in 2 containers.
 
 #### Contribution
 Because the microservices are independent they have only a connection to their own database. This way the application is scalable to infinity. The databases can be hosted for every application on their own in a place that does not matter for the overall application to work.
