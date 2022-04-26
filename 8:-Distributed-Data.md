@@ -3,6 +3,7 @@ Description
 
 ## Contents
 * [Group project designs](#Group-project-designs)
+* [Containerizing](#containerizing)
 * [Reflection](#reflection)
 
 ***
@@ -13,6 +14,19 @@ For the group project, we made designs that define how we build the services tha
 
 #### Contribution
 This subject contributes to the learning outcome because the design is the way the application is built and thinking about a scalable architecture before starting is important, especially when working with a group.
+
+***
+
+## Containerizing
+For this subject I containerized one of the microservices to be a deployable microservice. It can be run on any machine and will install mongoDB automatically on the first run.
+
+*[API gateway project](https://github.com/After-Dark-Communications/Q1-2022-APIGateway)
+*[survey api](https://github.com/After-Dark-Communications/Q1-2022-Express-Survey-Service)
+
+By downloading the projects above you can run the docker-compose of the API gateway and this will make sure the applications get run together in 2 containers.
+
+#### Contribution
+Because the microservices are independent they have only a connection to their own database. This way the application is scalable to infinity. The databases can be hosted for every application on their own in a place that does not matter for the overall application to work.
 
 ***
 
