@@ -21,7 +21,7 @@ _Got the feedback to use this:_
 
 #### Contribution
 
-The CICD pipeline is used 
+The CICD pipeline is used to automatically publish all applications to cloud-based platforms. These deployments will handle load-balancing and are contained in a Kubernetes cluster so they can update with minimal downtime.
 
 ***
 
