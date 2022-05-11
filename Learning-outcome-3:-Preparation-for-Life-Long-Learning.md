@@ -23,7 +23,7 @@ By learning how to use GitHub actions I am learning a valuable lesson to set up 
 ***
 
 ## CV
-My cv can be found [here](https://drive.google.com/file/d/1BHM63Y2zulVNOTGwZE5gv6NLtUfLRqcF/view?usp=sharing).
+My cv can be found [here](https://drive.google.com/file/d/1padmZbq56ShG0pBqsF5KpN92Sdz3JzLh/view?usp=sharing).
 
 #### Contribution
 
