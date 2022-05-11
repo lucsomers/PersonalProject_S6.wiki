@@ -34,4 +34,4 @@ _User storyboard that shows stories currently in progress_
 After getting feedback on our second presentation I heard that it would be better to lose PowerPoint presentations in our delivery so for the 3rd sprint I made a new board that visualized the user stories within our project. The ones that are finished and the ones for this sprint.
 
 ![image](https://user-images.githubusercontent.com/25814811/167808257-dfa02520-acc2-48e7-a960-7014b617f2c8.png)
-The board above can be found [here](https://github.com/orgs/After-Dark-Communications/projects/1/views/24)
+The board above can be found [here](https://github.com/orgs/After-Dark-Communications/projects/1/views/24) a more board like overview can be found [here](https://github.com/orgs/After-Dark-Communications/projects/1/views/25)
