@@ -1,6 +1,7 @@
 ## Contents
 * [Sprint planning](#sprint-planning)
-* [Weekly planning](#weekly-planning)
+* [Daily planning](#daily-planning)
+* [Reflection](#reflection)
 
 ***
 
@@ -22,6 +23,10 @@ This week the delivery of the product is key. Finalizing and preparing for this 
 
 ***
 
-## Weekly planning
+## Daily planning
 
-Every week we 
+Every day we do stand-up at the start of the day when everyone is present. In this stand-up, we talk through all tasks in progress. I ask about the status of every task there so everyone knows how the progress within each task is going and who needs help. When doing this stand-up I keep an eye on the discussions at the table. I will break them up when they take too long because I do think this is not the focus of the sprints.
+
+## Reflection
+
+What I learned while using this is that I can take the lead in the project. I focussed a lot on making sure that the stand-ups went smoothly and I do think by breaking up some discussions that I did grow in this part.
