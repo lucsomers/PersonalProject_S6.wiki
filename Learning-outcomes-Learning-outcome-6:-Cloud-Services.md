@@ -1,11 +1,13 @@
 Description
-> You can explain what a cloud platform provider is and can deploy (parts of) your application to a cloud platform. You integrate cloud services (for example: Serverless computing, cloud storage, container management) into your enterprise application, and can explain the added value of these cloud services for your application.
+> You can explain what a cloud platform provider is and can deploy (parts of) your application to a cloud platform. You integrate cloud services (for example Serverless computing, cloud storage, container management) into your enterprise application, and can explain the added value of these cloud services for your application.
 
 ***
 
 ## Contents
 
 * [Deployment through CICD](#deployment-through-CICD)
+* [Looking into cloud services](#cloud-services)
+* [Deployment to azure](#azure-deployment)
 * [Reflection](#reflection)
 
 ***
@@ -19,6 +21,26 @@ For this learning outcome, I am working on automatically deploying through our C
 ### Contribution
 
 This subject contributes to the learning outcome because I think it is important to learn how to automate the whole process until deployment to the cloud. The setup of the CICD pipeline in this proof of concept is only a starter to understanding how to even set up the environment for future use.
+
+***
+
+## Cloud services
+
+Before starting I have been looking into different cloud services. My findings can be seen [here](looking-into-cloudservices).
+
+### Contribution
+
+this subject contributes to the learning outcome because before deploying to a cloud service it is important to know what a cloud service is and what it can do. Also because there are so many cloud service providers I needed to make a good choice for what cloud service I will use.
+
+***
+
+## Azure deployment
+
+Within this subject, I started with the creation of an azure service through Fontys. I then created a server to start deploying to. After this, I created an image and pushed it to the docker hub. I need to figure out how to connect this image to my Azure server and then I will be done with hosting. I did make an automated push to azure services through their pipeline. This will happen when I push changes to the master branch.
+
+### Contribution
+
+This subject contributes to the learning outcome because I am learning how to actually host through a cloud service. I have also started to understand now how the cicd pipeline setup works.
 
 ***
 
