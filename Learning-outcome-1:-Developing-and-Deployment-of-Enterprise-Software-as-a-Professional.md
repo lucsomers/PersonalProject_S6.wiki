@@ -3,6 +3,7 @@ Description
 
 ## Contents
 * [Github projects](#github-projects)
+* [Workflow](#workflow)
 * [Refelection](reflection)
 
 ## Github projects
@@ -12,6 +13,14 @@ For this subject, I described how we work within our project group you can find 
 #### Contribution
 
 By learning to use Github projects I accomplished a central workspace where we keep all our documentation and codebases. The links that derive from this page lead to all places that would be useful or needed for specific tasks.
+
+## Workflow
+
+Within our project, we have used a workflow that would stay the same throughout the project. More info on our workflow can be found [here](workflow)
+
+#### Contribution
+
+By using a systematic workflow within the project we accomplish a good foundation to keep working at a good pace. By thinking about tasks in this boxed way I learn to plan better and see the amount of time a task will need more precisely.
 
 ## Reflection
 
