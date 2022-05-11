@@ -21,6 +21,8 @@ This week the actual creation will be done.
 
 This week the delivery of the product is key. Finalizing and preparing for this is important here. Also this week we will make a group feedback session where we give each other feedback and look back at the sprint and the progress that has been made. At last, we will pick the user stories that will be started in the next sprint or will move with us to the next sprint.
 
+![image](https://user-images.githubusercontent.com/25814811/167806194-504cf66d-bc03-4f85-a48f-cf24544f463b.png)
+
 ***
 
 ## Daily planning
