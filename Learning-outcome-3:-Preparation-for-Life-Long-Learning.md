@@ -5,6 +5,7 @@ Description
 
 ## Contents
 * [Github actions](#Github-actions)
+* [Cv](#cv)
 * [Reflection](#reflection)
 
 ***
@@ -21,6 +22,15 @@ By learning how to use GitHub actions I am learning a valuable lesson to set up 
 
 ***
 
+## CV
+My cv can be found [here](https://drive.google.com/file/d/1BHM63Y2zulVNOTGwZE5gv6NLtUfLRqcF/view?usp=sharing).
+
+#### Contribution
+
+By creating my cv and keeping it up to date I will be prepared to send it to where ever I would like to work.
+
+***
+
 ## Reflection
 
-I rate myself Orienting in this learning outcome because I can still learn a lot more in the future. I am planning on doing research on Blockchain and also to learn more about deploying to the cloud.
+I rate myself Orienting in this learning outcome because I can still learn a lot more in the future. I am planning on doing research on Blockchain and also learning more about deploying to the cloud.
