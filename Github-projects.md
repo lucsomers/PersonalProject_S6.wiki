@@ -1,6 +1,7 @@
 ## Contents
 * [Start of planning](#Start-planning)
 * [Github projects](#Github-projects)
+* [User story board](#User-stories-board)
 
 ***
 
@@ -22,8 +23,12 @@ This week I went all-in on the idea of GitHub projects. I made multiple boards t
 _Kanban board for our sprint planning_
 
 ![image](https://user-images.githubusercontent.com/25814811/163331068-74d93163-bddd-4a4c-87b3-0156f0597a84.png)
-_All user stories collected together some are planned already_
+_All user stories are collected together some are planned already_
 
 ![image](https://user-images.githubusercontent.com/25814811/163331231-6b7c6c45-afab-49f4-b802-a065eccbaae2.png)
-_User story board that shows stories currently in progress_
+_User storyboard that shows stories currently in progress_
 
+
+## User stories board
+
+After getting feedback on our second presentation I heard that it would be better to lose PowerPoint presentations in our delivery so for the 3rd sprint I made a new board that visualized the user stories within our project. The ones that are finished and the ones for this sprint.
