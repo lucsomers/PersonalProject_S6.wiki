@@ -33,4 +33,4 @@ By creating my cv and keeping it up to date I will be prepared to send it to whe
 
 ## Reflection
 
-I rate myself Orienting in this learning outcome because I can still learn a lot more in the future. I am planning on doing research on Blockchain and also learning more about deploying to the cloud.
+I rate myself Proficient in this learning outcome because I am prepared to start working in a company. I already worked within a big company and even promoted to teamlead there.
