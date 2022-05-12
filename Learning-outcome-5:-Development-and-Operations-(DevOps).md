@@ -7,6 +7,7 @@ Description
 
 * [Docker and Kubernetes](#Docker-and-Kubernetes)
 * [Github actions](#Github-actions)
+* [Azure deployment](#azure-deployment)
 
 ***
 
@@ -31,7 +32,7 @@ This subject contributes to the learning outcome because it is the first step in
 ***
 
 
-## Github actions
+## Azure deployment
 
 
 
