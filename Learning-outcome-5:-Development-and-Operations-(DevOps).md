@@ -30,6 +30,17 @@ This subject contributes to the learning outcome because it is the first step in
 
 ***
 
+
+## Github actions
+
+
+
+#### Contribution
+
+
+
+***
+
 ## Reflection
 
 For this learning outcome, I rate myself a beginner. I do understand the main usage of CI/CD and I do see the added value for a project this will bring. I need to look into this subject further and make sure to automatically deploy a created package to an external server before fully understanding how to use the CI/CD to its full potential.
