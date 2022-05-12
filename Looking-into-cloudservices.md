@@ -18,3 +18,7 @@ When I started looking into what kind of cloud services there are I found the fo
 
 ## Usage of cloud services
 
+When I looked into the different cloud services the requirements that I was looking for were the following:
+* The service must be free for the semester.
+* The service must be able to host .net core applications.
+* 
