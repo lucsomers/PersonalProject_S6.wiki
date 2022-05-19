@@ -37,4 +37,4 @@ After looking into this host I found that the plans they have started with a sma
 After logging in with my school account into azure I did find out that the azure services are very big. The number of different services that they provide does exceed what I need. The reason I still have chosen this one is that it is free for the remainder of the semester. Also, it is very quick to set up and integrate with Github actions which we were already using.
 
 * Kamatara:
-After checking out kamatara I found out that they only have a free trial that is 30 days long. This 
+After checking out kamatara I found out that they only have a free trial that is 30 days long. This made it not last for the rest of the semester. This is also why I did not choose this host.
