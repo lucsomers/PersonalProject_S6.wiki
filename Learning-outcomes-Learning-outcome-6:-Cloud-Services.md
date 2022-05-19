@@ -39,14 +39,14 @@ this subject contributes to the learning outcome because before deploying to a c
 Within this subject, I started with the creation of an azure service through Fontys. I then created a server to start deploying to. After this, I created an image and pushed it to the docker hub. I need to figure out how to connect this image to my Azure server and then I will be done with hosting. I did make an automated push to azure services through their pipeline. This will happen when I push changes to the master branch.
 
 
-After looking into this more I did get the project running on the server. Now every time I push to my [release/azureliveserver](https://github.com/After-Dark-Communications/Q1-2022-email-service/tree/release/azureliveserver) it will build and push a docker image to dockerhub and after this the azure server will pull this image and deploying it.
+After looking into this more I did get the project running on the server. Now every time I push to my [release/azureliveserver](https://github.com/After-Dark-Communications/Q1-2022-email-service/tree/release/azureliveserver) it will build and push a docker image to the docker hub and after this, the azure server will pull this image and deploying it. For a description of the steps look [here](deployment-of-email-service)
 
 ### Contribution
 
-This subject contributes to the learning outcome because I am learning how to actually host through a cloud service. I have also started to understand now how the cicd pipeline setup works.
+This subject contributes to the learning outcome because I learned how to deploy an email service to the cloud and make this automated.
 
 ***
 
 ## Reflection
 
-I would rate myself Orienting in this learning outcome because I am still looking into deployment to a cloud service. I am able to create a package through GitHub actions now and I can start to see value in deploying earlier than I did now. I will improve this in my next project.
+I would rate myself proficient in this learning outcome because I now fully understand how to deploy a project to the cloud and automate the process for this. After doing this hands-on I do think I would like to deploy a service to a different cloud service to see how it works there. The connection part was the part I looked up to but quickly found out that it was not hard to connect the existing pipeline to the deployment in azure.
