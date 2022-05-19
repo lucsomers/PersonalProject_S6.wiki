@@ -1,6 +1,10 @@
 Description
 > You are aware of specific data requirements for enterprise systems. You apply best practices for distributed data during your whole development process, both for non-functional and functional requirements. You especially take legal and ethical issues into consideration.
 
+__add a choice subject to all headers where you explain what you looked at and why you chose what you chose. also why you did not pick up the other ones__
+
+__What do I do next time __
+
 ## Contents
 * [Group project designs](#Group-project-designs)
 * [Containerizing](#containerizing)
