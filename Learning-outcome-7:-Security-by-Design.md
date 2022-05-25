@@ -6,6 +6,7 @@ Description
 ## Contents
 
 * [Kubernetes](#kubernetes)
+* [Security by design](#security-by-design)
 * [Reflection](#reflection)
 
 ***
@@ -21,6 +22,15 @@ The alternative I found was Minikube and with this, I set up a cluster without a
 
 #### Contribution
 This subject contributes to this learning outcome because it will make sure that our microservices are protected by the API gateway.
+
+***
+
+## Security by design
+
+When designing our application I did make an 
+
+#### Contribution
+
 
 ***
 
