@@ -22,6 +22,8 @@ Now every time I push to the release/azureliveserver branch the following will h
 * GitHub actions tells azure that there is an update
 * Azure downloads and deploys the latest image from the docker hub.
 
+The docker file for this can be found [here](https://github.com/After-Dark-Communications/Q1-2022-email-service/blob/release/azureliveserver/.github/workflows/master_emailservicegroup2.yml)
+
 ![image](https://user-images.githubusercontent.com/25814811/170213922-c9c5b311-d128-4378-ad9a-57835fc30113.png)
 
 ***
