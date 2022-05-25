@@ -29,3 +29,5 @@ Now every time I push to the release/azureliveserver branch the following will h
 ## Learning points
 
 When this was all done I started working on the docker file. Because of some problems with the nested folder structure of the project, it took longer than expected but I learned that when working with nested folders the docker file will need adaptation to compensate for it.
+
+There is also an bug with the swagger page not being accesable through the app service I am still looking into this.
