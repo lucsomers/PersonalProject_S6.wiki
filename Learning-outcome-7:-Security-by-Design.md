@@ -36,4 +36,4 @@ This subject contributes to the learning outcome because the security of the app
 ***
 
 ## Reflection
-I would rate myself Orienting in this learning outcome because I still need to look into authentication and security within the API gateway. I want to search for more info on the subject of securing the API gateway and I also want to look into how to work with tokens for use in our 
+I would rate myself Proficient in this learning outcome because the design of the application is made with security in mind. We talked about it in the group a lot and I do think this will be the best way to make the application secure.
