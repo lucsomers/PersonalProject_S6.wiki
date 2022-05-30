@@ -31,4 +31,4 @@ Because the microservices are independent they have only a connection to their o
 ***
 
 ## Reflection
-I would rate myself a Proficient in this learning outcome because
+I would rate myself Proficient in this learning outcome because the way we made the whole application work is made so that every microservice is self-contained. It has its own database and is not dependent on any service. Because the microservices are self-contained they are able to be disconnected and connected at will.
