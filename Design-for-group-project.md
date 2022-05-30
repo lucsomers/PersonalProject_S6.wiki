@@ -10,7 +10,7 @@ In this iteration, we got the feedback that the arrows should not point both way
 
 ***
 
-In this iteration, we removed the two-way arrows and started thinking about the usage of all services. The reason we removed the two way arrow is because of the feedback we received last time.
+In this iteration, we removed the two-way arrows and started thinking about the usage of all services. The reason we removed the two-way arrow is because of the feedback we received last time.
 ![MicroservicesCommunicationDiagram-microservices (1)](https://user-images.githubusercontent.com/25814811/164187732-de9d6c43-7857-46bb-964f-3bf1c671f19c.jpg)
 
 ***
@@ -23,4 +23,10 @@ After thinking about it we decided to go without the authentication service beca
 
 After this, we decided on which programs to use for development. We started working with the indicated platforms below. 
 ![MicroservicesCommunicationDiagram-microservices (3)](https://user-images.githubusercontent.com/25814811/164188307-efe2661b-0138-4b59-a1c4-37e6c0acc9f6.jpg)
+
+## Choices
+
+React: We made the choice to work with react because in our team two people already know to react and this makes sure we can quickly create an application. 
+
+Appsemble: The reason we picked Appsemble is that the promise of this program is to be easy to maintain without a lot of knowledge. Second, the framework already takes care of hosting and sec urty for a big part. This will save time in the end even if we have to learn the lowcode language.
 
