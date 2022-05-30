@@ -10,7 +10,7 @@ In this iteration, we got the feedback that the arrows should not point both way
 
 ***
 
-In this iteration, we removed the two-way arrows and started thinking about the usage of all services.
+In this iteration, we removed the two-way arrows and started thinking about the usage of all services. The reason we removed the two way arrow is because of the feedback we received last time.
 ![MicroservicesCommunicationDiagram-microservices (1)](https://user-images.githubusercontent.com/25814811/164187732-de9d6c43-7857-46bb-964f-3bf1c671f19c.jpg)
 
 ***
