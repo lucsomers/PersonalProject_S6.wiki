@@ -15,11 +15,12 @@ In this iteration, we removed the two-way arrows and started thinking about the 
 
 ***
 
-After thinking about it we decided to go without the authentication service because another group is making a service bus and they will be dealing with the authentication for the application. This way the user does not have to log in on all platforms. We also made the diagram look a bit more professional by changing the graphics to the current ones.
+After thinking about it we decided to go without the authentication service because another group is making a service bus and they will be dealing with the authentication for the application. This way the user does not have to log in on all platforms. We also made the diagram look a bit more professional by changing the graphics to the current ones. The reason we chose to do the authentication within the API gateway is that this way it is easy to update and maintain the security and authentication within the application.
+
 ![MicroservicesCommunicationDiagram-microservices (2)](https://user-images.githubusercontent.com/25814811/164187950-7464fa67-e7ba-4e6a-a69e-879f7c66dc51.jpg)
 
 ***
 
-After this, we decided on which programs to use for development. We started working with the indicated platforms below.
+After this, we decided on which programs to use for development. We started working with the indicated platforms below. 
 ![MicroservicesCommunicationDiagram-microservices (3)](https://user-images.githubusercontent.com/25814811/164188307-efe2661b-0138-4b59-a1c4-37e6c0acc9f6.jpg)
 
