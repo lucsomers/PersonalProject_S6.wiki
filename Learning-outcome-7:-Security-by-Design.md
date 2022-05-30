@@ -27,10 +27,11 @@ This subject contributes to this learning outcome because it will make sure that
 
 ## Security by design
 
-When designing our application I did make an 
+When designing our application, I made sure that every service is only accessible through the API gateway. Here will be an authentication step that makes sure the request is coming from the API gateway when going to a microservice.
 
 #### Contribution
 
+This subject contributes to the learning outcome because the security of the application can be managed in one place. This makes it easy to maintain and update the authentication of the application.
 
 ***
 
