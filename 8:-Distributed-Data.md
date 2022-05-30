@@ -31,4 +31,4 @@ Because the microservices are independent they have only a connection to their o
 ***
 
 ## Reflection
-I would rate myself a beginner in this subject because I understand the means of the distributed data and I now made one containerized application with it but I need to implement it to fully understand the way of working.
+I would rate myself a Proficient in this learning outcome because
