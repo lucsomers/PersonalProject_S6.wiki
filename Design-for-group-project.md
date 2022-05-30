@@ -31,3 +31,4 @@ Appsemble: The reason we picked Appsemble is that the promise of this program is
 
 express js: We picked express because it is lightweight and easy to setup. Also there was some knowledge about it in the group so it saves time to use this language for some parts in this semester.
 
+Microservice architecture: The reason we chose a microservice architecture is because 
