@@ -38,4 +38,4 @@ By designing the microservice architecture the way it is now we can always scale
 
 ## Reflection
 
-Because I am still understanding the deployment of the microservices and load-balancing I rate myself a Beginner in this learning outcome.
+I would rate myself Proficient in this learning outcome because I successfully deployed one of our microservices with the use of an automated process and also contributed a lot to the overall design within the project. 
