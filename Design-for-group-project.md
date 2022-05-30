@@ -28,5 +28,9 @@ After this, we decided on which programs to use for development. We started work
 
 React: We made the choice to work with react because in our team two people already know to react and this makes sure we can quickly create an application. 
 
-Appsemble: The reason we picked Appsemble is that the promise of this program is to be easy to maintain without a lot of knowledge. Second, the framework already takes care of hosting and sec urty for a big part. This will save time in the end even if we have to learn the lowcode language.
+Appsemble: The reason we picked Appsemble is that the promise of this program is to be easy to maintain without a lot of knowledge. Second, the framework already takes care of hosting and security for a big part. This will save time in the end even if we have to learn the low-code language. 
+
+.net core: The reason we picked .net core is because I wanted to dive deeper into .net and keep learning new things in this language.
+
+express js: We picked express because it is lightweight and easy to setup. Also there was some knowledge about it in the group so it saves time to use this language for some parts in this semester.
 
