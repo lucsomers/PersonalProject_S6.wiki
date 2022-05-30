@@ -34,11 +34,9 @@ This subject contributes to the learning outcome because it is the first step in
 
 ## Azure deployment
 
+Within this subject, I started with the creation of an azure service through Fontys. I then created a server to start deploying to. After this, I created an image and pushed it to the docker hub. I need to figure out how to connect this image to my Azure server and then I will be done with hosting. I did make an automated push to azure services through their pipeline. This will happen when I push changes to the master branch.
 
-
-#### Contribution
-
-
+After looking into this more I did get the project running on the server. Now every time I push to my [release/azureliveserver](https://github.com/After-Dark-Communications/Q1-2022-email-service/tree/release/azureliveserver) it will build and push a docker image to the docker hub and after this, the azure server will pull this image and deploying it. For a description of the steps look [here](deployment-of-email-service)
 
 ***
 
