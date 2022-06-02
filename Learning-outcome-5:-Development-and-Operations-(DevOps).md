@@ -6,6 +6,7 @@ Description
 ## Contents
 
 * [Docker and Kubernetes](#Docker-and-Kubernetes)
+* [Way of working](#way-of-working)
 * [Github actions](#Github-actions)
 * [Azure deployment](#azure-deployment)
 
@@ -19,6 +20,14 @@ For this learning outcome, I started looking into docker and Kubernetes. This wa
 #### Contribution
 
 This subject contributes to the learning outcome because through docker I am able to host my docker containers and I am able to pull these from a different place like azure.
+
+## Way of working
+
+Within the project, we used different rules to keep our workflow clean. When someone works on a feature he does so by creating a feature/branch_name branch. This branch is coming from the development branch. From the development branch, there will be created a release/branch_name branch. This branch will act as the activator for the deployment to the cloud service of choice. Before something gets merged to the dev branch there will be automatic testing this way the dev branch is a stable branch but in development. This is to make sure that everyone that works on a feature always has a working clean start. When there is a push to the release branch acceptance test will be run. This version gets delivered to the customer and if he gives the approval there will be a commit made to the release production branch which is the live version available to the public.
+
+#### Contribution
+
+This subject contributes to the learning goal because our way of working and how it is setup will make sure we have a smooth workflow in which we always try to be clean. The double-checking in the end by keeping development en production separate makes sure the acceptance tests are completed successfully and the customer likes the changes before going live.
 
 ***
 
@@ -45,4 +54,4 @@ After looking into this more I did get the project running on the server. Now ev
 
 ## Reflection
 
-For this learning outcome, I rate myself a beginner. I do understand the main usage of CI/CD and I do see the added value for a project this will bring. I need to look into this subject further and make sure to automatically deploy a created package to an external server before fully understanding how to use the CI/CD to its full potential.
+For this learning outcome, I rate myself a Proficient because after setting up a good CI/CD pipeline and making rules about how to work within the project I can see the value in this pipeline and it makes working together on a project very fast and clean. Because the development can be pushed live quickly I can easily give demos with a working product whenever I need it.
