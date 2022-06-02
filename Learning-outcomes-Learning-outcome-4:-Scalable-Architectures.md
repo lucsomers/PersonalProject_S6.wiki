@@ -4,7 +4,8 @@
 ## Contents
 * [Proof of concept projects](#proof-of-concept-projects)
 * [Designs for group project](#Design-for-group-project)
-* [Within the project](#Within-the-project)
+* [Scalability within the project](#Scalability-within-the-project)
+* [Reflection on choices in the project](#reflection-on-choices-in-the-project)
 * [Reflection](#reflection)
 
 ***
@@ -37,7 +38,17 @@ By designing the microservice architecture the way it is now we can always scale
 
 ***
 
-## Within the project
+## Scalability within the project
+
+The project is designed in a way that every microservice is self-contained. This means that one microservice will not be dependent on another. This makes sure that if one service is in need of a bigger database or more process power we are able to upscale every service individually depending on usage and needs. We could scale in width because multiple services can be connected to the gateway indefinitely, also we are able to scale in height by upgrading a system with better equipment to handle more requests or to save more data.
+
+#### Contribution
+
+This subject contributes to the learning outcome because within the designs of the project we kept in mind that the application must be able to scale up and down according to the needs of a customer. The application should be able to be used by different companies of different sizes and with different needs. For dinner in motion, it is important to be able to scale because the company could expand to different locations or become bigger because of expansion in a different branch like they are doing now with their museum exhibition with light.
+
+***
+
+## Reflection on choices in the project
 
 Within the project, we chose a microservice architecture because we wanted to be able to adapt to dinner in motion and integrate with their current systems in place already. With the whole class, we looked at the current systems in place at the company and came to the following conclusion (See picture below).
 
