@@ -39,7 +39,7 @@ By designing the microservice architecture the way it is now we can always scale
 
 ## Within the project
 
-Within the project, we chose a microservice architecture because we wanted to be able to adapt to dinner in motion and integrate with their current systems in place already. With the whole class, we looked at the current systems in place at the company and came to the following conclusion.
+Within the project, we chose a microservice architecture because we wanted to be able to adapt to dinner in motion and integrate with their current systems in place already. With the whole class, we looked at the current systems in place at the company and came to the following conclusion (See picture below).
 
 ![image](https://user-images.githubusercontent.com/25814811/171657135-0ec0f1c3-85cf-4a72-9590-a8c5d3861694.png)
 
