@@ -17,6 +17,9 @@ For this learning outcome, I started looking into docker and Kubernetes. This wa
 [Docker and Kubernetes](Docker-and-Kubernetes)
 
 #### Contribution
+
+This subject contributes to the learning outcome because through docker I am able to host my docker containers and I am able to pull these from a different place like azure.
+
 ***
 
 ## Github actions
