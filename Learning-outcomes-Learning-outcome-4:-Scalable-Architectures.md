@@ -4,6 +4,7 @@
 ## Contents
 * [Proof of concept projects](#proof-of-concept-projects)
 * [Designs for group project](#Design-for-group-project)
+* [Within the project](#Within-the-project)
 * [Reflection](#reflection)
 
 ***
@@ -36,6 +37,16 @@ By designing the microservice architecture the way it is now we can always scale
 
 ***
 
+## Within the project
+
+Within the project, we chose a microservice architecture because we wanted to be able to adapt to dinner in motion and integrate with their current systems in place already. With the whole class, we looked at the current systems in place at the company and came to the following conclusion.
+
+![image](https://user-images.githubusercontent.com/25814811/171657135-0ec0f1c3-85cf-4a72-9590-a8c5d3861694.png)
+
+The picture above is the real microservice architecture the company needs. Looking back at the current system design of our project I do think it would have been a better choice to keep to the microservice architecture according to the picture above and then build our system as part of the bigger picture in a monolithic way to keep things more organized and also to make sure the product was a more cohesive application. However, the way we did work now made sure everybody could work in a more comfortable zone because the language in which everyone could write was connected to all different services. I do think this made for faster delivery of functional products.
+
+***
+
 ## Reflection
 
-I would rate myself Proficient in this learning outcome because I successfully deployed one of our microservices with the use of an automated process and also contributed a lot to the overall design within the project. 
+I would rate myself Proficient in this learning outcome because I successfully deployed one of our microservices with the use of an automated process and also contributed a lot to the overall design of the project. I did that both a monolithic and microservice approach are valuable to a design and that a combination of both would have worked better in the project we made.
