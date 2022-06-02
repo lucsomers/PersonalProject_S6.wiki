@@ -4,6 +4,7 @@ Description
 ## Contents
 * [Group project designs](#Group-project-designs)
 * [Containerizing](#containerizing)
+* [General Data Protection Regulation](#general-data-protection-regulation)
 * [Reflection](#reflection)
 
 ***
@@ -27,6 +28,16 @@ By downloading the projects above you can run the docker-compose of the API gate
 
 #### Contribution
 Because the microservices are independent they have only a connection to their own database. This way the application is scalable to infinity. The databases can be hosted for every application on their own in a place that does not matter for the overall application to work.
+
+***
+
+## General Data Protection Regulation
+
+GDPR for short. This subject only applies when working with personal data. After looking into this within our project we quickly found out that we don't have personal data that is stored within any database. The data that is saved will be nonpersonal and editable within the company. The questions and answers for the surveys are anonymous this does not fall under the personal data category. There is a possibility that the manager will add questions to the survey that do ask for personal data but this is the responsibility of the person who made the surveys.
+
+#### Contribution
+
+This subject contributes to the learning outcome because it would have been illegal to save personal data without encryption. Also, it would be illegal to save personal data without telling the customer you are saving personal data. Because we looked into this ahead of time we could easily access how much time we needed to spend on implementing the GDPR rules.
 
 ***
 
