@@ -1,5 +1,5 @@
 Description
-> You deliver professional products according to planning, which is the result of a structured and methodical investigation. You have a critical view towards your own and other people’s work, by comparing them to alternatives, judging the structured and methodical approach and considering general accepted and ethical values. Your products are validated with stakeholders and other available research, and you can judge & communicate the relevance and value of the project in its own context.
+> You deliver professional products according to planning, resulting from a structured and methodical investigation. You have a critical view towards your own and other people’s work, by comparing them to alternatives, judging the structured and methodical approach, and considering general accepted and ethical values. Your products are validated by stakeholders and other available research, and you can judge & communicate the relevance and value of the project in its own context.
 
 
 ***
@@ -7,6 +7,7 @@ Description
 ## Contents
 
 * [Github actions](#github-actions)
+* [Emerging trends research](#emerging-trends-research)
 * [Reflection](#reflection)
 
 ***
@@ -22,5 +23,15 @@ The research above is contributing to this learning outcome because it was my fi
 
 ***
 
+## Emerging trends research
+
+In this subject, I made a research document about blockchain and the possible implementation of this within our project. The research can be found [here](https://docs.google.com/document/d/1q6-G2_7j9uGyYuJIDMur6onjx48M68XEdwspIbdQ914/edit?usp=sharing)
+
+### Contribution
+
+This subject contributes to the learning outcome because it is important to practice research skills for the next semesters.
+
+***
+
 ## Reflection
-I would rate myself Orienting in this learning outcome because I still need to do full research on the use of blockchain within my project.
+I would rate myself Proficient in this learning outcome because I did propper research about blockchain and used triangulation and research methods to come to a conclusion about the usage within my group project.
