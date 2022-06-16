@@ -38,7 +38,7 @@ To set up the CI/CD pipeline I chose Github actions. With this, I wanted to make
 
 #### Choice
 
-When looking into CI/CD I viewed a few pipeline programs before making the choice for GitHub actions here are my findings:
+When looking into CI/CD I viewed a few pipeline programs before making the choice for GitHub actions. I needed a program that would teach me what a ci/cd pipeline was and also something that was free to use the whole semester. Here are my findings:
 
 * **CircleCi:** When looking into circle ci I thought it was very easy to set up and use the program. But this wouldn't let me learn the more basics of ci/cd this is why I did not go for this option in the backend. It is used in our front-end to set up and deploys there and I do like to use it for further projects when possible but for now, I want to learn how a pipeline works and I do think that that is better done with something else.
 * **Jenkins:** After looking into Jenkins I saw that there was a lot of documentation and I did work with it in my internship but I did not set it up there. After talking with the group they said they tried to set up Jenkins multiple times but it was not that easy to grasp so that threw me off. I do like to look into this in the future because working with a full setup was very nice during my internship.
