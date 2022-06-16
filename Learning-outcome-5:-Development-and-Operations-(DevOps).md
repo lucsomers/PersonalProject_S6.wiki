@@ -40,11 +40,11 @@ To set up the CI/CD pipeline I chose Github actions. With this, I wanted to make
 
 Before I started using GitHub actions we were using something else. I picked up GitHub actions because we were already working in GitHub and this made sure we kept everything in one place. I did look into different options before picking this one. I looked into the following:
 
-* Excel: Very good program but not to keep everything connected and to work with multiple people. Also, Excel has its uses but not really this one.
-* Jira: I did have a bit of experience with Jira but after looking into this more I think it will take too much time to fully implement this and understand it because Jira has a lot of functionality and our small team with a small-time window does not have the time to learn this.
-* Github projects: After looking into this I started using the nonbeta variant. This was not good and did not meet what I expected from a program like this. It was too hard to keep track of everything in one place and it did not work fast enough.
-Github projects beta: After seeing that there was a beta of the old Github actions I looked into it. This did work I could make views for all the tasks that we needed and I also could keep the different tasks on different boards and show these in place of a presentation and all of this was done in 1 hour. This also was an environment where we already worked so this gave even more reason to use it.
-* Trello: I looked into Trello and discussed this with the group. I used it for multiple projects now but for the size of our group, it is not feasible. Trello does not give us the free amount of content different programs give us and it does not have the easy overviews like GitHub actions. It is however very fast to set up and I do like this more when I am with a smaller group and smaller project.
+* **Excel:** Very good program but not to keep everything connected and to work with multiple people. Also, Excel has its uses but not really this one.
+* **Jira:** I did have a bit of experience with Jira but after looking into this more I think it will take too much time to fully implement this and understand it because Jira has a lot of functionality and our small team with a small-time window does not have the time to learn this.
+* **Github projects:** After looking into this I started using the non-beta variant. This was not good and did not meet what I expected from a program like this. It was too hard to keep track of everything in one place and it did not work fast enough.
+**Github projects beta:** After seeing that there was a beta of the old Github actions I looked into it. This did work I could make views for all the tasks that we needed and I also could keep the different tasks on different boards and show these in place of a presentation and all of this was done in 1 hour. This also was an environment where we already worked so this gave even more reason to use it.
+* **Trello:** I looked into Trello and discussed this with the group. I used it for multiple projects now but for the size of our group, it is not feasible. Trello does not give us the free amount of content different programs give us and it does not have the easy overviews like GitHub actions. It is however very fast to set up and I do like this more when I am with a smaller group and smaller project.
 
 #### Contribution
 
