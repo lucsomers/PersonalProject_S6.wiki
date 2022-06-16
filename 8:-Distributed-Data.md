@@ -33,7 +33,7 @@ Because the microservices are independent they have only a connection to their o
 
 ## General Data Protection Regulation
 
-GDPR for short. After looking into the rules for this I did find out that we are not saving any personal data according to [these rules](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm#shortcut-2). Because we are not saving this kind of data and only receiving it from a different application this means we do not have to show a page in our application that would meet the transparent information guidelines that can be found [here](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm#shortcut-9).
+GDPR for short. After looking into the rules for this I did find out that we are not saving any personal data according to [these rules](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm#shortcut-2). Because we are not saving this kind of data and only receiving it from a different application this means we do not have to show a page in our application that would meet the transparent information guidelines that can be found [here](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm#shortcut-9). Further information about when GDPR applies and not applies can be found [here](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm#shortcut-0).
 
 #### Contribution
 
